@@ -34,8 +34,8 @@
                 "exec": [
                   "if (pm.response.code === 200) {",
                   "    const response = pm.response.json();",
-                  "    pm.collectionVariables.set('adminToken', response.data.token);",
-                  "    console.log('Admin token saved:', response.data.token);",
+                  "    pm.collectionVariables.set('adminToken', response.token);",
+                  "    console.log('Admin token saved:', response.token);",
                   "}"
                 ],
                 "type": "text/javascript"
@@ -71,8 +71,8 @@
                 "exec": [
                   "if (pm.response.code === 200) {",
                   "    const response = pm.response.json();",
-                  "    pm.collectionVariables.set('userToken', response.data.token);",
-                  "    console.log('User token saved:', response.data.token);",
+                  "    pm.collectionVariables.set('userToken', response.token);",
+                  "    console.log('User token saved:', response.token);",
                   "}"
                 ],
                 "type": "text/javascript"
