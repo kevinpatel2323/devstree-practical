@@ -17,15 +17,18 @@
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "seed": "ts-node src/database/seeds/seed.ts",
-    "setup": "./setup-database.sh"
+    "setup": "./setup-database.sh",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:dev:up": "docker-compose -f docker-compose.dev.yml up -d",
+    "docker:dev:down": "docker-compose -f docker-compose.dev.yml down",
+    "docker:dev:logs": "docker-compose -f docker-compose.dev.yml logs -f",
+    "docker:seed": "docker-compose --profile seed up seed",
+    "docker:dev:seed": "docker-compose -f docker-compose.dev.yml --profile seed up seed"
   },
-  "keywords": [
-    "nestjs",
-    "availability",
-    "booking",
-    "jwt",
-    "postgresql"
-  ],
+  "keywords": ["nestjs", "availability", "booking", "jwt", "postgresql"],
   "author": "",
   "license": "ISC",
   "dependencies": {
